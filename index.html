@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stack Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Stack Visualizer</h1>
+
+  <div class="container">
+    <!-- Input and Buttons -->
+    <div class="controls">
+      <input type="text" id="stackInput" placeholder="Enter value">
+      <button id="pushBtn">Push</button>
+      <button id="popBtn">Pop</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <!-- Info Section -->
+    <div class="info">
+      <p><b>Top:</b> <span id="top">None</span></p>
+      <p><b>Recently Pushed:</b> <span id="recentPush">None</span></p>
+      <p><b>Recently Popped:</b> <span id="recentPop">None</span></p>
+      <p><b>Size:</b> <span id="size">0</span></p>
+      <div class="message" id="message">Message Box</div>
+    </div>
+
+    <!-- Stack Bucket -->
+    <div class="bucket" id="bucket"></div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f4f9;
+  margin: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.controls input, .controls button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background: #3498db;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.info {
+  text-align: left;
+  font-size: 16px;
+}
+
+.message {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #333;
+  background: #eaf0f1;
+}
+
+.bucket {
+  width: 200px;
+  height: 300px;
+  border: 3px solid black;
+  border-top: none;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 5px;
+  background: white;
+}
+
+.stack-element {
+  width: 90%;
+  padding: 8px;
+  margin: 5px 0;
+  background: #27ae60;
+  color: white;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+}
